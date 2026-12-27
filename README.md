@@ -1,4 +1,4 @@
-# AttendWise v3
+# AttendWise v3.
 
 Added:
 - Attended +1
